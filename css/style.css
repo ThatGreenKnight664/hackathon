@@ -15,8 +15,8 @@
 body {
   margin: 0;
   font-family: Calibri, Arial, sans-serif;
-  color: #1F3864;
-  background-color: #F4F7FD;
+  color: #633c1e;
+  background-color: #fdf8f4;
   line-height: 1.5;
 }
 
@@ -31,7 +31,7 @@ main > section {
 }
 
 .site-header {
-  background-color: #1F3864;
+  background-color: #633c1e;
 }
 
 .logo {
@@ -45,7 +45,7 @@ main > section {
 .nav-toggle {
   font: inherit;
   font-weight: bold;
-  color: #1F3864;
+  color: #633c1e;
   background-color: #CADCFC;
   border: 0;
   border-radius: 6px;
@@ -66,7 +66,7 @@ main > section {
 
 .hero-date {
   font-weight: bold;
-  color: #4A5F8C;
+  color: #8c694a;
 }
 
 .banner {
@@ -83,25 +83,25 @@ main > section {
 .btn {
   display: inline-block;
   padding: 12px 20px;
-  border: 2px solid #1F3864;
+  border: 2px solid #633c1e;
   border-radius: 6px;
   font-weight: bold;
   text-decoration: none;
 }
 
 .btn-primary {
-  background-color: #1F3864;
+  background-color: #633c1e;
   color: #FFFFFF;
 }
 
 .btn-secondary {
   background-color: #FFFFFF;
-  color: #1F3864;
+  color: #633c1e;
 }
 
 .track {
   background-color: #FFFFFF;
-  border: 3px solid #1F3864;
+  border: 3px solid #633c1e;
   padding: 20px;
 }
 
@@ -114,12 +114,12 @@ main > section {
   margin: 0;
   padding: 0;
   background-color: #FFFFFF;
-  border: 3px solid #1F3864;
+  border: 3px solid #633c1e;
 }
 
 .schedule-list li {
   padding: 12px 16px;
-  border-bottom: 1px solid #CADCFC;
+  border-bottom: 1px solid #fce1ca;
 }
 
 .schedule-list li:last-child {
@@ -133,7 +133,7 @@ main > section {
 .tile {
   margin: 0;
   background-color: #FFFFFF;
-  border: 2px solid #1F3864;
+  border: 2px solid #633c1e;
 }
 
 .tile img {
@@ -154,14 +154,14 @@ main > section {
 
 .sponsor {
   background-color: #FFFFFF;
-  border: 2px dashed #4A5F8C;
+  border: 2px dashed #8c694a;
   padding: 10px 16px;
   font-weight: bold;
 }
 
 .site-footer {
-  background-color: #1E2761;
-  color: #CADCFC;
+  background-color: #603c1e;
+  color: #fce1ca;
   text-align: center;
   padding: 24px;
 }
@@ -175,11 +175,13 @@ main > section {
 /* L1: Track cards              My choice: grid */
 .track-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr); 
-  /*repeat(3 , 1fr) means there are 3 colums with 1fr of spacing.
-  value1: colums number; value2: colum spacing.*/
+  grid-template-columns: repeat(1, 1fr); 
+  /*repeat(3 , 1fr) means there are 3 colums with 1fr of width.
+  value1: colums number; value2: colum width.
+  repeat is used for repeating the action of making the colums 1fr wide.*/
   gap: 24px;
 }
+
 
 /* L2: Schedule rows            My choice: flex */
 .schedule-list li{
@@ -192,7 +194,7 @@ main > section {
 /* L3: Past winners gallery     My choice: grid */
 .winners-grid{
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 16px;
 }
 
@@ -209,13 +211,31 @@ main > section {
    ========================================================== */
 
 /* M1: Flexible images */
-
+img{
+  max-width: 100%;
+  height: auto;
+}
 
 /* M2: Track cards, mobile-first */
-
+@media (min-width:600px){
+  .track-grid{
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (min-width:900px){
+  .track-grid{
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
 
 /* M3: Gallery, mobile-first */
-
+@media (min-width: 900px){
+  .winners-grid{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  }  
+}
 
 /* ==========================================================
    PART 3: NAVIGATION
